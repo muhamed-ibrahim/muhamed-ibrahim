@@ -24,10 +24,12 @@
 </p>
 
 <h3 align="left">GitHub Stats:</h3>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhamed-ibrahim&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true" alt="GitHub stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhamed-ibrahim&layout=compact&langs_count=6&hide=php,html,css&theme=radical&hide_border=true" alt="Most used languages" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=muhamed-ibrahim&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=muhamed-ibrahim&layout=compact&langs_count=6&hide=php,html,css&theme=radical&hide_border=true" alt="Most used languages" height="170" />
 </p>
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhamed-ibrahim&theme=radical&hide_border=true" alt="GitHub streak" />
